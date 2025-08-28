@@ -9,6 +9,7 @@ My most recent occupations:
    - Teaching Assistant at UBC CS department.
 
 # What I'm passionate about? ⚡
+* Onchain: Built [SpendFi](https://github.com/makhshari/permissionless) to Swipe and build credit on Chain.
 * Backend Development: What's more exciting than designing and coding the backbone of a system?
 * Testing: It's always fun to break a working code 👓
    * API testing tool ⚒️: [StressThing](https://github.com/makhshari/StressThing)
@@ -38,7 +39,7 @@ Reach out to me if you wish to collaborate with me or if you want to learn these
 
 ## When I'm not coding...
 * Playing drums🥁
-   * I was the drummer for [Crows in the Rain](https://open.spotify.com/artist/2Xk3Hc122tA7NeychRuT0u?si=fZ8AacFlTEuNFnZ6XopEBg&dl_branch=1) for 3 years. We recorded three albums (23 songs) with some of the songs having [over 100k Streams on Spotify](https://open.spotify.com/track/2M4OCoJ5q4sYmItQ2YQcH8?si=aa2caadf74d14382)❤️. 
+   * I was the drummer for [Crows in the Rain](https://open.spotify.com/artist/2Xk3Hc122tA7NeychRuT0u?si=fZ8AacFlTEuNFnZ6XopEBg&dl_branch=1) for 3 years. We recorded three albums (23 songs) with some of the songs having [half a million Streams on Spotify](https://open.spotify.com/track/2M4OCoJ5q4sYmItQ2YQcH8?si=aa2caadf74d14382)❤️. 
 * Spending time with friends and families, playing soccer, cooking, reading, skateboarding, ... ☀️   
 
  # How to reach me?
