@@ -2,12 +2,6 @@
 Hello 👋
 I'm Amir (he/him),
 
-I'm 25, graduated with masters from UBC Computer Engineering Department 🎓
-
-My most recent occupations: 
-   - Research Assistant at SALT Lab @UBC ECE Department working on a research project by [Intel](https://www.intel.ca/content/www/ca/en/homepage.html)
-   - Teaching Assistant at UBC CS department.
-
 # What I'm passionate about? ⚡
 * Onchain: Built [SpendFi](https://github.com/makhshari/permissionless) to Swipe and build credit on Chain.
 * Backend Development: What's more exciting than designing and coding the backbone of a system?
@@ -28,14 +22,6 @@ My most recent occupations:
    * 🧠 [8-puzzle problem](https://github.com/makhshari/8puzzle-1)
    * 🧠 [Roman Routing problem](https://github.com/makhshari/RomanyCities)
 
-**BUT**, I'm always on a mission to learn something new..
- # What I'm learning 'now'? 🌱
- * System Design: Load balancers and Design Patterns for Microservices...
- * Programming Languages: Ruby and Go...
- * Testing: How to test distributed and cloud-based systems...
- * Frameworks: Java Spring
-
-Reach out to me if you wish to collaborate with me or if you want to learn these skills too! 
 
 ## When I'm not coding...
 * Playing drums🥁
