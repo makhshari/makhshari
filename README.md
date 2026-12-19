@@ -30,7 +30,7 @@ I'm Amir (he/him),
 
  # How to reach me?
 
- [My Linkedin](https://www.linkedin.com/in/makhshari/) 
+ [My Linkedin](https://www.linkedin.com/in/amirosein/) 
 
  [My Homepage](https://makhshari.github.io/)    
 
